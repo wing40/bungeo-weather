@@ -1,52 +1,52 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T10:58:48.080060+09:00",
+ "generatedAt": "2026-12-08T22:12:21.605067+09:00",
  "source": "KMA getUltraSrtNcst (기상청 초단기실황)",
  "attribution": "기상청",
  "cities": {
   "seoul": {
-   "tempC": 6.8,
-   "pty": 1,
-   "rain1h": 1.3,
-   "wind": 1.8,
-   "humidity": 96.0,
-   "observedAt": "2026-12-08T10:00:00+09:00",
+   "tempC": 7.0,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 2.9,
+   "humidity": 77.0,
+   "observedAt": "2026-12-08T21:00:00+09:00",
    "stale": false
   },
   "incheon": {
-   "tempC": 6.1,
-   "pty": 1,
-   "rain1h": 1.0,
-   "wind": 2.2,
-   "humidity": 100.0,
-   "observedAt": "2026-12-08T10:00:00+09:00",
-   "stale": false
-  },
-  "daejeon": {
-   "tempC": 9.9,
-   "pty": 0,
-   "rain1h": 0.0,
-   "wind": 1.0,
-   "humidity": 98.0,
-   "observedAt": "2026-12-08T10:00:00+09:00",
-   "stale": false
-  },
-  "daegu": {
-   "tempC": 12.8,
-   "pty": 1,
-   "rain1h": 0.5,
-   "wind": 1.4,
-   "humidity": 95.0,
-   "observedAt": "2026-12-08T10:00:00+09:00",
-   "stale": false
-  },
-  "gwangju": {
-   "tempC": 10.6,
+   "tempC": 7.2,
    "pty": 0,
    "rain1h": 0.0,
    "wind": 1.9,
-   "humidity": 92.0,
-   "observedAt": "2026-12-08T10:00:00+09:00",
+   "humidity": 80.0,
+   "observedAt": "2026-12-08T21:00:00+09:00",
+   "stale": false
+  },
+  "daejeon": {
+   "tempC": 8.7,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 1.2,
+   "humidity": 98.0,
+   "observedAt": "2026-12-08T21:00:00+09:00",
+   "stale": false
+  },
+  "daegu": {
+   "tempC": 10.3,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 2.4,
+   "humidity": 79.0,
+   "observedAt": "2026-12-08T21:00:00+09:00",
+   "stale": false
+  },
+  "gwangju": {
+   "tempC": 9.4,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 1.4,
+   "humidity": 85.0,
+   "observedAt": "2026-12-08T21:00:00+09:00",
    "stale": false
   },
   "busan": {
@@ -56,26 +56,28 @@
    "wind": 0.6,
    "humidity": 99.0,
    "observedAt": "2026-12-08T10:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "ulsan": {
-   "tempC": 12.8,
+   "tempC": 10.2,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 1.6,
-   "humidity": 96.0,
-   "observedAt": "2026-12-08T10:00:00+09:00",
+   "wind": 3.6,
+   "humidity": 85.0,
+   "observedAt": "2026-12-08T21:00:00+09:00",
    "stale": false
   },
   "jeju": {
-   "tempC": 13.3,
+   "tempC": 12.5,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 3.2,
-   "humidity": 82.0,
-   "observedAt": "2026-12-08T10:00:00+09:00",
+   "wind": 4.3,
+   "humidity": 70.0,
+   "observedAt": "2026-12-08T21:00:00+09:00",
    "stale": false
   }
  },
- "failures": []
+ "failures": [
+  "busan: URLError <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ]
 }
