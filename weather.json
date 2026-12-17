@@ -1,79 +1,79 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T09:03:22.505861+09:00",
+ "generatedAt": "2026-12-17T14:50:48.991381+09:00",
  "source": "KMA getUltraSrtNcst (기상청 초단기실황)",
  "attribution": "기상청",
  "cities": {
   "seoul": {
-   "tempC": 3.5,
+   "tempC": 4.5,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 3.2,
-   "humidity": 87.0,
-   "observedAt": "2026-12-17T08:00:00+09:00",
+   "wind": 3.7,
+   "humidity": 61.0,
+   "observedAt": "2026-12-17T14:00:00+09:00",
    "stale": false
   },
   "incheon": {
-   "tempC": 4.2,
+   "tempC": 5.6,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 2.5,
-   "humidity": 84.0,
-   "observedAt": "2026-12-17T08:00:00+09:00",
+   "wind": 2.3,
+   "humidity": 63.0,
+   "observedAt": "2026-12-17T14:00:00+09:00",
    "stale": false
   },
   "daejeon": {
-   "tempC": 5.2,
-   "pty": 1,
-   "rain1h": 0.1,
-   "wind": 2.4,
-   "humidity": 95.0,
-   "observedAt": "2026-12-17T08:00:00+09:00",
-   "stale": false
-  },
-  "daegu": {
-   "tempC": 6.4,
-   "pty": 0,
-   "rain1h": 0.0,
-   "wind": 1.1,
-   "humidity": 94.0,
-   "observedAt": "2026-12-17T08:00:00+09:00",
-   "stale": false
-  },
-  "gwangju": {
    "tempC": 6.3,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 2.1,
-   "humidity": 94.0,
-   "observedAt": "2026-12-17T08:00:00+09:00",
+   "wind": 2.3,
+   "humidity": 63.0,
+   "observedAt": "2026-12-17T14:00:00+09:00",
    "stale": false
   },
-  "busan": {
-   "tempC": 7.3,
+  "daegu": {
+   "tempC": 8.1,
    "pty": 0,
    "rain1h": 0.0,
    "wind": 2.5,
-   "humidity": 90.0,
-   "observedAt": "2026-12-17T08:00:00+09:00",
+   "humidity": 64.0,
+   "observedAt": "2026-12-17T14:00:00+09:00",
+   "stale": false
+  },
+  "gwangju": {
+   "tempC": 7.3,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 2.9,
+   "humidity": 63.0,
+   "observedAt": "2026-12-17T14:00:00+09:00",
+   "stale": false
+  },
+  "busan": {
+   "tempC": 10.0,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 3.4,
+   "humidity": 54.0,
+   "observedAt": "2026-12-17T14:00:00+09:00",
    "stale": false
   },
   "ulsan": {
-   "tempC": 6.6,
+   "tempC": 9.1,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 1.9,
-   "humidity": 97.0,
-   "observedAt": "2026-12-17T08:00:00+09:00",
+   "wind": 2.8,
+   "humidity": 65.0,
+   "observedAt": "2026-12-17T14:00:00+09:00",
    "stale": false
   },
   "jeju": {
-   "tempC": 9.9,
+   "tempC": 10.3,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 6.4,
-   "humidity": 77.0,
-   "observedAt": "2026-12-17T08:00:00+09:00",
+   "wind": 4.7,
+   "humidity": 62.0,
+   "observedAt": "2026-12-17T14:00:00+09:00",
    "stale": false
   }
  },
