@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T09:30:27.237089+09:00",
+ "generatedAt": "2026-12-19T15:11:14.099056+09:00",
  "source": "KMA getUltraSrtNcst (기상청 초단기실황)",
  "attribution": "기상청",
  "cities": {
@@ -11,7 +11,7 @@
    "wind": 3.1,
    "humidity": 45.0,
    "observedAt": "2026-12-19T08:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "incheon": {
    "tempC": -3.3,
@@ -20,7 +20,7 @@
    "wind": 2.1,
    "humidity": 50.0,
    "observedAt": "2026-12-19T08:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "daejeon": {
    "tempC": -1.9,
@@ -29,7 +29,7 @@
    "wind": 1.1,
    "humidity": 56.0,
    "observedAt": "2026-12-19T08:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "daegu": {
    "tempC": 1.9,
@@ -38,7 +38,7 @@
    "wind": 0.9,
    "humidity": 46.0,
    "observedAt": "2026-12-19T08:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "gwangju": {
    "tempC": 1.0,
@@ -47,7 +47,7 @@
    "wind": 0.9,
    "humidity": 57.0,
    "observedAt": "2026-12-19T08:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "busan": {
    "tempC": 3.8,
@@ -56,7 +56,7 @@
    "wind": 0.2,
    "humidity": 48.0,
    "observedAt": "2026-12-19T08:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "ulsan": {
    "tempC": 2.3,
@@ -65,7 +65,7 @@
    "wind": 1.1,
    "humidity": 44.0,
    "observedAt": "2026-12-19T08:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "jeju": {
    "tempC": 7.0,
@@ -74,8 +74,17 @@
    "wind": 4.0,
    "humidity": 66.0,
    "observedAt": "2026-12-19T08:00:00+09:00",
-   "stale": false
+   "stale": true
   }
  },
- "failures": []
+ "failures": [
+  "seoul: URLError <urlopen error timed out>",
+  "incheon: URLError <urlopen error timed out>",
+  "daejeon: URLError <urlopen error timed out>",
+  "daegu: URLError <urlopen error timed out>",
+  "gwangju: URLError <urlopen error timed out>",
+  "busan: URLError <urlopen error timed out>",
+  "ulsan: URLError <urlopen error timed out>",
+  "jeju: URLError <urlopen error timed out>"
+ ]
 }
