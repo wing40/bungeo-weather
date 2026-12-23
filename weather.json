@@ -1,79 +1,79 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T11:18:39.286220+09:00",
+ "generatedAt": "2026-12-23T18:57:25.551862+09:00",
  "source": "KMA getUltraSrtNcst (기상청 초단기실황)",
  "attribution": "기상청",
  "cities": {
   "seoul": {
-   "tempC": 3.8,
+   "tempC": 6.8,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 2.4,
+   "wind": 1.1,
    "humidity": 69.0,
-   "observedAt": "2026-12-23T10:00:00+09:00",
+   "observedAt": "2026-12-23T18:00:00+09:00",
    "stale": false
   },
   "incheon": {
-   "tempC": 5.7,
+   "tempC": 4.3,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 1.7,
-   "humidity": 69.0,
-   "observedAt": "2026-12-23T10:00:00+09:00",
+   "wind": 0.2,
+   "humidity": 85.0,
+   "observedAt": "2026-12-23T18:00:00+09:00",
    "stale": false
   },
   "daejeon": {
-   "tempC": 2.3,
-   "pty": 0,
-   "rain1h": 0.0,
-   "wind": 0.1,
-   "humidity": 81.0,
-   "observedAt": "2026-12-23T10:00:00+09:00",
-   "stale": false
-  },
-  "daegu": {
-   "tempC": 2.5,
-   "pty": 0,
-   "rain1h": 0.0,
-   "wind": 0.7,
-   "humidity": 77.0,
-   "observedAt": "2026-12-23T10:00:00+09:00",
-   "stale": false
-  },
-  "gwangju": {
-   "tempC": 3.8,
-   "pty": 0,
-   "rain1h": 0.0,
-   "wind": 0.3,
-   "humidity": 76.0,
-   "observedAt": "2026-12-23T10:00:00+09:00",
-   "stale": false
-  },
-  "busan": {
-   "tempC": 3.7,
+   "tempC": 6.9,
    "pty": 0,
    "rain1h": 0.0,
    "wind": 0.6,
-   "humidity": 67.0,
-   "observedAt": "2026-12-23T10:00:00+09:00",
+   "humidity": 61.0,
+   "observedAt": "2026-12-23T18:00:00+09:00",
+   "stale": false
+  },
+  "daegu": {
+   "tempC": 6.2,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 0.1,
+   "humidity": 61.0,
+   "observedAt": "2026-12-23T18:00:00+09:00",
+   "stale": false
+  },
+  "gwangju": {
+   "tempC": 6.4,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 0.3,
+   "humidity": 72.0,
+   "observedAt": "2026-12-23T18:00:00+09:00",
+   "stale": false
+  },
+  "busan": {
+   "tempC": 7.4,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 0.5,
+   "humidity": 52.0,
+   "observedAt": "2026-12-23T18:00:00+09:00",
    "stale": false
   },
   "ulsan": {
-   "tempC": 4.5,
+   "tempC": 6.4,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 1.2,
-   "humidity": 59.0,
-   "observedAt": "2026-12-23T10:00:00+09:00",
+   "wind": 1.6,
+   "humidity": 55.0,
+   "observedAt": "2026-12-23T18:00:00+09:00",
    "stale": false
   },
   "jeju": {
-   "tempC": 10.2,
-   "pty": 0,
-   "rain1h": 0.0,
-   "wind": 1.7,
-   "humidity": 65.0,
-   "observedAt": "2026-12-23T10:00:00+09:00",
+   "tempC": 12.1,
+   "pty": 1,
+   "rain1h": 1.5,
+   "wind": 1.6,
+   "humidity": 85.0,
+   "observedAt": "2026-12-23T18:00:00+09:00",
    "stale": false
   }
  },
