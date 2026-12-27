@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T17:48:59.405095+09:00",
+ "generatedAt": "2026-12-28T01:09:58.535347+09:00",
  "source": "KMA getUltraSrtNcst (기상청 초단기실황)",
  "attribution": "기상청",
  "cities": {
@@ -11,7 +11,7 @@
    "wind": 0.3,
    "humidity": 76.0,
    "observedAt": "2026-12-27T17:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "incheon": {
    "tempC": -3.6,
@@ -20,7 +20,7 @@
    "wind": 1.2,
    "humidity": 94.0,
    "observedAt": "2026-12-27T17:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "daejeon": {
    "tempC": -0.7,
@@ -29,7 +29,7 @@
    "wind": 1.1,
    "humidity": 59.0,
    "observedAt": "2026-12-27T17:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "daegu": {
    "tempC": -0.1,
@@ -38,7 +38,7 @@
    "wind": 0.1,
    "humidity": 39.0,
    "observedAt": "2026-12-27T17:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "gwangju": {
    "tempC": -1.5,
@@ -47,7 +47,7 @@
    "wind": 0.7,
    "humidity": 84.0,
    "observedAt": "2026-12-27T17:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "busan": {
    "tempC": 0.6,
@@ -56,7 +56,7 @@
    "wind": 0.8,
    "humidity": 41.0,
    "observedAt": "2026-12-27T17:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "ulsan": {
    "tempC": 0.9,
@@ -65,7 +65,7 @@
    "wind": 2.3,
    "humidity": 35.0,
    "observedAt": "2026-12-27T17:00:00+09:00",
-   "stale": false
+   "stale": true
   },
   "jeju": {
    "tempC": 3.4,
@@ -78,6 +78,13 @@
   }
  },
  "failures": [
-  "jeju: RemoteDisconnected Remote end closed connection without response"
+  "seoul: URLError <urlopen error timed out>",
+  "incheon: URLError <urlopen error timed out>",
+  "daejeon: URLError <urlopen error timed out>",
+  "daegu: URLError <urlopen error timed out>",
+  "gwangju: URLError <urlopen error timed out>",
+  "busan: URLError <urlopen error timed out>",
+  "ulsan: URLError <urlopen error timed out>",
+  "jeju: URLError <urlopen error timed out>"
  ]
 }
