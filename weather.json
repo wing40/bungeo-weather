@@ -1,83 +1,81 @@
 {
  "version": 1,
- "generatedAt": "2027-01-02T15:10:19.298758+09:00",
+ "generatedAt": "2027-01-02T22:49:34.243965+09:00",
  "source": "KMA getUltraSrtNcst (기상청 초단기실황)",
  "attribution": "기상청",
  "cities": {
   "seoul": {
-   "tempC": -4.3,
+   "tempC": -8.5,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 6.9,
-   "humidity": 43.0,
-   "observedAt": "2027-01-02T14:00:00+09:00",
+   "wind": 3.6,
+   "humidity": 52.0,
+   "observedAt": "2027-01-02T22:00:00+09:00",
    "stale": false
   },
   "incheon": {
-   "tempC": -3.6,
+   "tempC": -7.5,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 2.6,
-   "humidity": 49.0,
-   "observedAt": "2027-01-02T14:00:00+09:00",
+   "wind": 1.8,
+   "humidity": 54.0,
+   "observedAt": "2027-01-02T22:00:00+09:00",
    "stale": false
   },
   "daejeon": {
-   "tempC": -2.8,
+   "tempC": -5.6,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 3.4,
-   "humidity": 53.0,
-   "observedAt": "2027-01-02T14:00:00+09:00",
+   "wind": 0.7,
+   "humidity": 70.0,
+   "observedAt": "2027-01-02T22:00:00+09:00",
    "stale": false
   },
   "daegu": {
-   "tempC": 0.7,
-   "pty": 0,
-   "rain1h": 0.0,
-   "wind": 1.9,
-   "humidity": 40.0,
-   "observedAt": "2027-01-02T14:00:00+09:00",
-   "stale": false
-  },
-  "gwangju": {
-   "tempC": 0.0,
+   "tempC": -3.7,
    "pty": 0,
    "rain1h": 0.0,
    "wind": 1.7,
-   "humidity": 90.0,
-   "observedAt": "2027-01-02T14:00:00+09:00",
+   "humidity": 52.0,
+   "observedAt": "2027-01-02T22:00:00+09:00",
+   "stale": false
+  },
+  "gwangju": {
+   "tempC": -3.4,
+   "pty": 0,
+   "rain1h": 0.0,
+   "wind": 0.7,
+   "humidity": 82.0,
+   "observedAt": "2027-01-02T22:00:00+09:00",
    "stale": false
   },
   "busan": {
-   "tempC": 3.7,
+   "tempC": -2.1,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 2.7,
-   "humidity": 38.0,
-   "observedAt": "2027-01-02T14:00:00+09:00",
+   "wind": 1.2,
+   "humidity": 40.0,
+   "observedAt": "2027-01-02T22:00:00+09:00",
    "stale": false
   },
   "ulsan": {
-   "tempC": 2.2,
+   "tempC": -3.4,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 3.4,
-   "humidity": 32.0,
-   "observedAt": "2027-01-02T14:00:00+09:00",
+   "wind": 2.8,
+   "humidity": 42.0,
+   "observedAt": "2027-01-02T22:00:00+09:00",
    "stale": false
   },
   "jeju": {
-   "tempC": 5.1,
+   "tempC": 4.1,
    "pty": 0,
    "rain1h": 0.0,
-   "wind": 6.6,
-   "humidity": 59.0,
-   "observedAt": "2027-01-02T07:00:00+09:00",
-   "stale": true
+   "wind": 6.7,
+   "humidity": 62.0,
+   "observedAt": "2027-01-02T22:00:00+09:00",
+   "stale": false
   }
  },
- "failures": [
-  "jeju: RemoteDisconnected Remote end closed connection without response"
- ]
+ "failures": []
 }
